@@ -30,7 +30,7 @@ export default function CreatePage() {
   const [registros, setRegistros] = useState([
     {
       id: 1,
-      nombre: "Juan",
+      nombre: "Juan Pablo",
       apellido: "García",
       email: "juan@ejemplo.com",
       telefono: "123456789",
